@@ -1,0 +1,17 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Go binaries and build output
+/gateway
+/messaging-gateway
+/bin/
+/dist/
+*.exe
+*.test
+
+# Coverage and logs
+coverage.out
+coverage.html
+*.log
